@@ -1,0 +1,94 @@
+.sidebar {
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #2a2d5f;
+  transition: width 0.3s ease;
+  overflow: hidden;
+  width: 250px;
+  z-index: 1000;
+}
+
+.sidebar .nav-link {
+  white-space: nowrap;
+  overflow: hidden;
+  color: #333;
+}
+
+.sidebar .nav-link.active {
+  background-color: #fff;
+}
+
+.sidebar .nav-link.active span, .sidebar .nav-link.active svg {
+  color: #000;
+}
+
+.sidebar .sidebar-header {
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sidebar .toggle-btn {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+}
+
+.sidebar .username {
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+  display: inline-block;
+  opacity: 1;
+  visibility: visible;
+}
+
+.sidebar.collapsed {
+  width: 70px;
+}
+
+.sidebar.collapsed .nav-link span {
+  display: none;
+}
+
+.sidebar.collapsed .dropdown-toggle::after {
+  display: none;
+}
+
+.sidebar.collapsed .username {
+  opacity: 0;
+  visibility: hidden;
+  width: 0;
+  margin: 0;
+  transition: all 0.3s ease;
+}
+
+span {
+  color: #ffffff;
+}
+
+svg {
+  color: #ffffff;
+}
+
+hr {
+  color: #fff;
+}
+
+.body-container {
+  margin-top: 15px;
+  margin-left: 250px;
+  padding-left: 15px;
+  padding-right: 15px;
+  transition: margin-left 0.3s ease;
+}
+
+.body-container.collapsed {
+  margin-left: 70px;
+}
+
+body {
+  color: #ffffff;
+}
+
